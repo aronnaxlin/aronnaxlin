@@ -148,6 +148,13 @@
 <table align="center">
   <tr>
     <td align="center" width="180" valign="top">
+      <a href="https://bgm.tv/subject/554779">
+        <img src="https://lain.bgm.tv/r/400/pic/cover/l/17/c7/554779_oPitO.jpg" width="140" alt="学生会也有洞！"><br>
+        <b>学生会也有洞！</b>
+      </a><br>
+      <sub>📺 9 / 12</sub>
+    </td>
+    <td align="center" width="180" valign="top">
       <a href="https://bgm.tv/subject/630160">
         <img src="https://lain.bgm.tv/r/400/pic/cover/l/9e/b5/630160_tL25y.jpg" width="140" alt="黑暗召唤师在地下恋爱中"><br>
         <b>黑暗召唤师在地下恋爱中</b>
@@ -160,13 +167,6 @@
         <b>出包王女</b>
       </a><br>
       <sub>📺 2 / 26</sub>
-    </td>
-    <td align="center" width="180" valign="top">
-      <a href="https://bgm.tv/subject/554779">
-        <img src="https://lain.bgm.tv/r/400/pic/cover/l/17/c7/554779_oPitO.jpg" width="140" alt="学生会也有洞！"><br>
-        <b>学生会也有洞！</b>
-      </a><br>
-      <sub>📺 8 / 12</sub>
     </td>
     <td align="center" width="180" valign="top">
       <a href="https://bgm.tv/subject/537738">
